@@ -37,7 +37,7 @@ This project is ideal for learning, testing, and comparing software development 
 
 ---
 
-## 🧱 Architectural Overview
+##  Architectural Overview
 
 The same system is implemented in three styles to illustrate how each paradigm handles the same problem.
 
